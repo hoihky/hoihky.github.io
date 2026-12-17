@@ -568,6 +568,7 @@ a:hover { color: var(--accent-hover); text-decoration: underline; }
 
 .ebook-table {
   width: 100%;
+  table-layout: fixed;
   border-collapse: collapse;
   margin: 1.25rem 0;
   font-size: 0.95rem;
@@ -581,6 +582,24 @@ a:hover { color: var(--accent-hover); text-decoration: underline; }
   border: 1px solid var(--border);
   padding: 0.65rem 0.85rem;
   text-align: left;
+  vertical-align: top;
+  word-break: break-word;
+}
+
+.ebook-table th:nth-child(1),
+.ebook-table td:nth-child(1) {
+  width: 24%;
+}
+
+.ebook-table th:nth-child(2),
+.ebook-table td:nth-child(2) {
+  width: 46%;
+}
+
+.ebook-table th:nth-child(3),
+.ebook-table td:nth-child(3) {
+  width: 30%;
+  line-height: 1.55;
 }
 
 .ebook-table th {
